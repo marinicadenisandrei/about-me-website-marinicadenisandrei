@@ -146,7 +146,7 @@ jobs:
       # Desktop preset (lighthouserc.json) for every URL — 3 runs, median asserted.
       - name: Lighthouse — desktop (home, /projects, a project, /learning, /contact)
         id: lhci-desktop
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: ./lighthouserc.json
           urls: |
@@ -163,7 +163,7 @@ jobs:
       # Mobile preset (Lighthouse default: Moto G Power emulation, slow 4G) for the home page only.
       - name: Lighthouse — mobile (home)
         id: lhci-mobile
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: ./lighthouserc.mobile.json
           urls: |
